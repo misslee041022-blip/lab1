@@ -1,0 +1,26 @@
+/* 배경색 변경 */
+body {
+  background-color: #f0f8ff;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* id 사용 */
+#main-title {
+  color: darkblue;
+  text-align: center;
+}
+
+/* class 사용 */
+.section {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+}
+
+/* 또 다른 class */
+.section h2 {
+  color: plum;
+}
